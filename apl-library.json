@@ -1,9 +1,9 @@
 {
-  "name": "robotpy_wpimath",
+  "name": "wpimath",
   "package": "robotpy-wpimath",
   "version": "1.0.0",
-  "title": "مكتبة robotpy_wpimath للغة APL",
-  "description": "مكتبة robotpy_wpimath للغة APL. كلمات عربية للغة APL تلف حزمة wpimath.",
+  "title": "مكتبة wpimath للغة APL",
+  "description": "مكتبة wpimath للغة APL. كلمات عربية للغة APL تلف حزمة wpimath.",
   "entry": "robotpy_wpimath_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
