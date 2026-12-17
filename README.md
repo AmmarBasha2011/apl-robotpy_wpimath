@@ -1,11 +1,11 @@
-# مكتبة robotpy_wpimath للغة APL
+# مكتبة wpimath للغة APL
 
-مكتبة robotpy_wpimath للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wpimath`.
+مكتبة wpimath للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wpimath`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل robotpy_wpimath
+عمار مكتبة تحميل wpimath
 ```
 
 أو من داخل مشروعك:
